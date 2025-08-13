@@ -1,2 +1,2 @@
 
-[Gather From Tabs](gather-from-tabs)
+[Gather From Tabs](Gather-From-Tabs)
