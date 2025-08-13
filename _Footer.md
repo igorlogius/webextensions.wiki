@@ -1,1 +1,1 @@
-Fooooooooooooooooooooooooooooooooooooooooooooooter
+Custom Footer
