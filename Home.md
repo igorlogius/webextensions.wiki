@@ -42,9 +42,11 @@ Now you can return to the page and reload it.
 After a brief delay (1 seconds) after the page has loaded, the button should be clicked automatically. 
  
 
-## Add a delay 
+## Example: add an inital delay 
 
-tbd. 
+Now lays say your internet is loading the page takes longer for some reason and the element is available initally. 
+This can be a source of error. To get around this one can simply increase the "inital delay" for the click action to be executed.
+Click the toolbar button and open the rules page and then click into the "Inital Delay" colum of the rule you want to delay. The number needs to entered in milliseconds (1000ms = 1s) 
 
 # Gather From Tabs (gather-from-tabs)
 
